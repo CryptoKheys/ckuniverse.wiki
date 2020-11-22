@@ -16,6 +16,7 @@ Autres ressources :
 - [coingecko-api](https://www.coingecko.com/en/api)
 - [UniSwap subgraph](https://github.com/Uniswap/uniswap-v2-subgraph)
 - [graphQL](https://thegraph.com/docs/graphql-api#schema)
+- [playground subgraph uniswap](https://thegraph.com/explorer/subgraph/uniswap/uniswap-v2)
 - [neo4j](https://neo4j.com/try-neo4j/?ref=brb)
 - [playlist codeconcept](https://www.youtube.com/playlist?list=PLs_WqGRq69UiSaXX85NRUX4rkeiNP3K6l) (pour nestJS, bonne playlist d'intro)
 - [playlist Tech Wall](https://www.youtube.com/playlist?list=PLl3CtU4THqPZt6ay6iYT3uZaOMT_yUN-l) (grosso modo la même chose, mais il prend un peu plus le temps, et il explique un peu mieux)
